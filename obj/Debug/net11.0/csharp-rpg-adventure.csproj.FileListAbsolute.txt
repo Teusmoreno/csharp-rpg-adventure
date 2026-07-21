@@ -1,0 +1,15 @@
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\bin\Debug\net11.0\csharp-rpg-adventure.exe
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\bin\Debug\net11.0\csharp-rpg-adventure.deps.json
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\bin\Debug\net11.0\csharp-rpg-adventure.runtimeconfig.json
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\bin\Debug\net11.0\csharp-rpg-adventure.dll
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\bin\Debug\net11.0\csharp-rpg-adventure.pdb
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\csharp-rpg-adventure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\csharp-rpg-adventure.AssemblyInfoInputs.cache
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\csharp-rpg-adventure.AssemblyInfo.cs
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\csharp-rpg-adventure.csproj.CoreCompileInputs.cache
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\csharp-rpg-adventure.sourcelink.json
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\csharp-rpg-adventure.dll
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\refint\csharp-rpg-adventure.dll
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\csharp-rpg-adventure.pdb
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\csharp-rpg-adventure.genruntimeconfig.cache
+C:\Users\teusm\code\projetos\csharp-rpg-adventure\obj\Debug\net11.0\ref\csharp-rpg-adventure.dll
